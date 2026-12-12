@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-cumulative-frequency-and-ogive",
+  "version": "1.0.0",
+  "description": "Cumulative frequency in Arabic: the running totals, the median and quartiles read off the ogive by interpolation, and the interquartile range",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["maths", "statistics", "cumulative frequency", "ogive", "quartiles", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
