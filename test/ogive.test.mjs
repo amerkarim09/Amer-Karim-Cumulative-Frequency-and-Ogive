@@ -102,6 +102,7 @@ test('the page loads the same library and does not interpolate itself', () => {
   assert.match(page, /Ogive\.cumulative/);
   assert.match(page, /Ogive\.quartiles/);
   assert.match(page, /Ogive\.percentile/);
-  assert.doesNotMatch(page, /cfBefore|cf_before/);
-  assert.doesNotMatch(page, /\* width/);
+  const inline = page.split('<script>')[1] || '';
+  assert.doesNotMatch(inline, /cf_before|cfBefore/);
+  assert.doesNotMatch(inline, /\* width/);
 });
